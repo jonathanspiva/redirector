@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "aws-cdk": "^2.1149.0",
     "cdk-nag": "^3.1.0",
     "jest": "^30.5.2",
@@ -37,8 +37,8 @@
     "typescript": "~5.9.3"
   },
   "dependencies": {
-    "@aws-sdk/client-cloudfront": "^3.1176.0",
-    "@aws-sdk/client-route-53": "^3.1176.0",
+    "@aws-sdk/client-cloudfront": "^3.1179.0",
+    "@aws-sdk/client-route-53": "^3.1179.0",
     "aws-cdk-lib": "^2.278.0",
     "constructs": "^10.8.1",
     "source-map-support": "^0.5.21",
